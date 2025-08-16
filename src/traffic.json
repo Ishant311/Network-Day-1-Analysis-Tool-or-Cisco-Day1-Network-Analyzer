@@ -1,0 +1,5 @@
+{
+  "R1-R2": {"demand": 60000, "app": "Video"},
+  "R2-R3": {"demand": 20000, "app": "Browsing"},
+  "R1-R3": {"demand": 80000, "app": "Backup"}
+}

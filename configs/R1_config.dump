@@ -1,0 +1,10 @@
+hostname R1
+interface GigabitEthernet0/0
+ ip address 10.0.0.1 255.255.255.252
+ bandwidth 50000
+ mtu 1500
+
+interface GigabitEthernet0/1
+ ip address 10.0.0.5 255.255.255.252
+ bandwidth 40000
+ mtu 1500
